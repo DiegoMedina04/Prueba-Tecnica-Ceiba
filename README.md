@@ -57,11 +57,8 @@ npm start            # Ejecuta la versión compilada
 
 # Testing
 npm test             # Ejecuta pruebas unitarias
-npm run test:watch   # Ejecuta pruebas en modo watch
-npm run test:coverage # Genera reporte de cobertura
 
 # Base de Datos
-npm run migration:generate  # Genera nueva migración
 npm run migration:run       # Ejecuta migraciones pendientes
 ```
 
